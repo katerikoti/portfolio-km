@@ -72,6 +72,53 @@ document.addEventListener('DOMContentLoaded', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 
+
+  // ── Screenshot gallery ──
+  const lightbox = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lb-img');
+  const lbCap = document.getElementById('lb-cap');
+  let galleryKey = '', galleryTitle = '', galleryCount = 0, galleryIndex = 0, lastTrigger = null;
+
+  function showSlide(i) {
+    galleryIndex = (i + galleryCount) % galleryCount;
+    lbImg.src = 'images/' + galleryKey + '/' + (galleryIndex + 1) + '.webp?v=5';
+    lbImg.alt = galleryTitle + ' screenshot ' + (galleryIndex + 1);
+    lbCap.textContent = galleryTitle + ' · ' + (galleryIndex + 1) + ' / ' + galleryCount;
+  }
+
+  function openGallery(btn) {
+    lastTrigger = btn;
+    galleryKey = btn.dataset.gallery;
+    galleryTitle = btn.dataset.title;
+    galleryCount = parseInt(btn.dataset.count, 10) || 1;
+    showSlide(0);
+    lightbox.hidden = false;
+    document.body.style.overflow = 'hidden';
+    lightbox.querySelector('.lb-close').focus();
+  }
+
+  function closeGallery() {
+    lightbox.hidden = true;
+    document.body.style.overflow = '';
+    if (lastTrigger) lastTrigger.focus();
+  }
+
+  document.querySelectorAll('.project-shot[data-gallery]').forEach(btn => {
+    btn.addEventListener('click', () => openGallery(btn));
+  });
+  lightbox.querySelector('.lb-close').addEventListener('click', closeGallery);
+  lightbox.querySelector('.lb-prev').addEventListener('click', () => showSlide(galleryIndex - 1));
+  lightbox.querySelector('.lb-next').addEventListener('click', () => showSlide(galleryIndex + 1));
+  lightbox.addEventListener('click', (e) => {
+    if (e.target === lightbox) closeGallery();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (lightbox.hidden) return;
+    if (e.key === 'Escape') closeGallery();
+    else if (e.key === 'ArrowLeft') showSlide(galleryIndex - 1);
+    else if (e.key === 'ArrowRight') showSlide(galleryIndex + 1);
+  });
+
   // ── Mobile hero full-width backgrounds ──
   function updateHeroMobileBg() {
     const hero = document.getElementById('hero');

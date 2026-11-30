@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
 
@@ -203,10 +203,21 @@
   <div class="section-inner" style="padding-bottom:0">
     <div class="section-label" id="section-projects-label" data-fi="04 - Rakentamiani asioita">04 - Things I've built</div>
   </div>
-  <div class="projects-grid">
-
-    <div class="project-card">
-      <span class="project-num">001</span>
+  <div class="projects-grid featured-grid">
+    <div class="project-card featured">
+      <button type="button" class="project-shot" data-gallery="atlasshare" data-count="5" data-title="AtlasShare" aria-label="View AtlasShare screenshots"><span class="frame"><span class="frame-inner"><img src="images/atlasshare/1.webp?v=2" alt="AtlasShare map view" loading="lazy"></span></span><span class="shot-badge" data-fi="5 kuvakaappausta">5 screenshots</span></button>
+      <div class="project-type" id="p13-type" data-fi="Web-sovellus · Full-Stack · PWA">Web App · Full-Stack · PWA</div>
+      <h3>AtlasShare</h3>
+      <p id="p13-desc" data-fi="Merkitse käymäsi maat yksityiselle maailmankartalle ja yhdistä se perheen ja ystävien kanssa jaetussa näkymässä. Yksityisyys edellä: ei syötettä, ei seurantaa.">Track the countries you've visited on a private world map, then combine it with family and friends in a shared view. Private by design: no feed, no tracking.</p>
+      <div class="project-tags">
+        <span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Tailwind</span><span class="tag">Prisma</span><span class="tag">PostgreSQL</span><span class="tag">PWA</span>
+      </div>
+      <div class="project-links">
+        <a href="https://atlasshare.eu" target="_blank" rel="noopener noreferrer" id="p13-live" data-fi="Sovellus ↗">Live app ↗</a>
+      </div>
+    </div>
+    <div class="project-card featured">
+      <button type="button" class="project-shot" data-gallery="speakeasy" data-count="5" data-title="Speakeasy" aria-label="View Speakeasy screenshots"><span class="frame"><span class="frame-inner"><img src="images/speakeasy/1.webp" alt="Speakeasy topic screen" loading="lazy"></span></span><span class="shot-badge" data-fi="5 kuvakaappausta">5 screenshots</span></button>
       <div class="project-type" id="p12-type" data-fi="Web-sovellus · Full-Stack · PWA">Web App · Full-Stack · PWA</div>
       <h3>Speakeasy</h3>
       <p id="p12-desc" data-fi="Puheharjoitus-PWA. Pyöritä pyörää, saat odottamattoman aiheen, valmistaudu, puhu ääneen ajastetun session ajan ja arvioi miltä se tuntui. Suunniteltu tekemään päivittäisestä harjoittelusta helppoa.">A speaking-practice PWA. Spin the wheel, get an unexpected topic, prepare, speak out loud for a timed session, and rate how it felt. Built to make daily speaking practice simple.</p>
@@ -218,20 +229,21 @@
         <a href="https://github.com/katerikoti/speakeasy" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </div>
-    <div class="project-card">
-      <span class="project-num">002</span>
-      <div class="project-type" id="p9-type" data-fi="Verkkosivu">Website</div>
-      <h3>ViaDia Joensuu</h3>
-      <p id="p9-desc" data-fi="WordPress-sivusto joensuulaiselle yhdistykselle, joka tukee ihmisiä arjessa kohtaamispaikkojen, ruoka-avun ja yhteisötoiminnan kautta.">WordPress website for a Joensuu-based non-profit supporting people through community meeting places, food aid and social activities.</p>
+    <div class="project-card featured">
+      <button type="button" class="project-shot" data-gallery="jordania" data-count="5" data-title="Jordania.fi" aria-label="View Jordania.fi screenshots"><span class="frame"><span class="frame-inner"><img src="images/jordania/1.webp" alt="Jordania.fi front page" loading="lazy"></span></span><span class="shot-badge" data-fi="5 kuvakaappausta">5 screenshots</span></button>
+      <div class="project-type" id="p11-type" data-fi="Verkkosivu · Matkailu">Website · Travel</div>
+      <h3>Jordania.fi</h3>
+      <p id="p11-desc" data-fi="Suomenkielinen matkaopas Jordaniaan, tietoa kohteista, vinkkejä ja linkkejä paikallisen matkanjärjestäjän paketteihin.">A Finnish-language travel guide to Jordan, covering destinations, travel tips, and links to a local tour provider's packages.</p>
       <div class="project-tags">
-        <span class="tag">WordPress</span><span class="tag">Elementor</span>
+        <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
       </div>
       <div class="project-links">
-        <a href="https://joensuu.viadia.fi" target="_blank" rel="noopener noreferrer" id="p9-live" data-fi="Sivusto ↗">Live site ↗</a>
+        <a href="https://katerikoti.github.io/jordania.fi/" target="_blank" rel="noopener noreferrer" id="p11-live" data-fi="Sivusto ↗">Live site ↗</a>
+        <a href="https://github.com/katerikoti/jordania.fi" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </div>
-    <div class="project-card">
-      <span class="project-num">003</span>
+    <div class="project-card featured">
+      <button type="button" class="project-shot" data-gallery="karelia" data-count="5" data-title="Karelia Ulkorakennus" aria-label="View Karelia Ulkorakennus screenshots"><span class="frame"><span class="frame-inner"><img src="images/karelia/1.webp" alt="Karelia Ulkorakennus front page" loading="lazy"></span></span><span class="shot-badge" data-fi="5 kuvakaappausta">5 screenshots</span></button>
       <div class="project-type" id="p3-type" data-fi="Verkkosivu · Kurssiprojekti">Website · Course project</div>
       <h3>Karelia Ulkorakennus</h3>
       <p id="p3-desc" data-fi="Sivusto ulkorakennusyritykselle. Sisältää tekoälychatbotin sekä ajanvarausjärjestelmän PHP/MySQL-backendillä ja admin-paneelilla.">A website for an outdoor construction company. Includes an AI chatbot and a booking system with a PHP/MySQL backend and an admin panel.</p>
@@ -242,8 +254,12 @@
         <a href="https://github.com/katerikoti/karelia-ulkorakennus" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </div>
+  </div>
+  <div class="section-inner" style="padding-bottom:0">
+    <div class="section-label" id="more-projects-label" data-fi="Lisää projekteja">More projects</div>
+  </div>
+  <div class="projects-grid">
     <div class="project-card">
-      <span class="project-num">004</span>
       <div class="project-type" id="p1-type" data-fi="Web-sovellus · Full-Stack">Web App · Full-Stack</div>
       <h3>Let It Go</h3>
       <p id="p1-desc" data-fi="Kirjoita mitä et pysty sanomaan ääneen, paina lähetä ja päästä irti. Full-stack-sovellus salatuilla viesteillä, rakennettu Next.js:llä ja Supabasella.">Write what you can't say out loud, hit send, and let it go. A full-stack app with encrypted messages built with Next.js and Supabase.</p>
@@ -256,70 +272,17 @@
       </div>
     </div>
     <div class="project-card">
-      <span class="project-num">005</span>
-      <div class="project-type" id="p7-type" data-fi="Verkkosivu · Kurssiprojekti">Website · Course project</div>
-      <h3>Pielisen Pyörähuolto</h3>
-      <p id="p7-desc" data-fi="Sivusto polkupyöräkorjaamolle. Sisältää tekoälychatbotin sekä ajanvarausjärjestelmän PHP/MySQL-backendillä ja admin-paneelilla.">A website for a bicycle repair shop. Includes an AI chatbot and a booking system with a PHP/MySQL backend and an admin panel.</p>
+      <div class="project-type" id="p9-type" data-fi="Verkkosivu">Website</div>
+      <h3>ViaDia Joensuu</h3>
+      <p id="p9-desc" data-fi="WordPress-sivusto joensuulaiselle yhdistykselle, joka tukee ihmisiä arjessa kohtaamispaikkojen, ruoka-avun ja yhteisötoiminnan kautta.">WordPress website for a Joensuu-based non-profit supporting people through community meeting places, food aid and social activities.</p>
       <div class="project-tags">
-        <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">AI chatbot</span>
+        <span class="tag">WordPress</span><span class="tag">Elementor</span>
       </div>
       <div class="project-links">
-        <a href="https://github.com/katerikoti/pielisen-pyorahuolto" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://joensuu.viadia.fi" target="_blank" rel="noopener noreferrer" id="p9-live" data-fi="Sivusto ↗">Live site ↗</a>
       </div>
     </div>
     <div class="project-card">
-      <span class="project-num">006</span>
-      <div class="project-type" id="p11-type" data-fi="Verkkosivu · Matkailu">Website · Travel</div>
-      <h3>Jordania.fi</h3>
-      <p id="p11-desc" data-fi="Suomenkielinen matkaopas Jordaniaan, tietoa kohteista, vinkkejä ja linkkejä paikallisen matkanjärjestäjän paketteihin.">A Finnish-language travel guide to Jordan, covering destinations, travel tips, and links to a local tour provider's packages.</p>
-      <div class="project-tags">
-        <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
-      </div>
-      <div class="project-links">
-        <a href="https://katerikoti.github.io/jordania.fi/" target="_blank" rel="noopener noreferrer" id="p11-live" data-fi="Sivusto ↗">Live site ↗</a>
-        <a href="https://github.com/katerikoti/jordania.fi" target="_blank" rel="noopener noreferrer">GitHub</a>
-      </div>
-    </div>
-    <div class="project-card">
-      <span class="project-num">007</span>
-      <div class="project-type" id="p4-type" data-fi="Mobiilisovellus · Peli">Mobile App · Game</div>
-      <h3>Christmas App</h3>
-      <p id="p4-desc" data-fi="Jouluinen mobiilisovellus neljällä minipelillä React Nativella, ensimmäinen askeleeni mobiilisovellusten pariin.">A festive mobile app with four mini-games built in React Native, my first step into mobile development.</p>
-      <div class="project-tags">
-        <span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">React Navigation</span>
-      </div>
-      <div class="project-links">
-        <a href="https://github.com/katerikoti/christmas-app" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-      </div>
-    </div>
-    <div class="project-card">
-      <span class="project-num">008</span>
-      <div class="project-type" id="p5-type" data-fi="Verkkosivu · Kurssiprojekti">Website · Course project</div>
-      <h3>Koivu &amp; Kupari</h3>
-      <p id="p5-desc" data-fi="Sivusto puusepänyritykselle, siisti ja ammattimainen muotoilu brändin identiteetin ja käsityön henkeen.">A website for a carpentry business, with a clean, professional design built to reflect the brand's identity and craft.</p>
-      <div class="project-tags">
-        <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
-      </div>
-      <div class="project-links">
-        <a href="https://katerikoti.github.io/koivukupari/" target="_blank" rel="noopener noreferrer" id="p5-live" data-fi="Sivusto ↗">Live site ↗</a>
-        <a href="https://github.com/katerikoti/koivukupari" target="_blank" rel="noopener noreferrer">GitHub</a>
-      </div>
-    </div>
-    <div class="project-card">
-      <span class="project-num">009</span>
-      <div class="project-type" id="p10-type" data-fi="Verkkosivu · Peli">Website · Game</div>
-      <h3>Puzzle Plane</h3>
-      <p id="p10-desc" data-fi="Pelisivusto lapsilleni, lentokoneessa on klikattavia ikkunoita, joista pääsee minipeleihin. Ensimmäinen koodausprojektini.">A game site I built for my kids, an airplane with clickable windows leading to mini-games. My very first coding project.</p>
-      <div class="project-tags">
-        <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
-      </div>
-      <div class="project-links">
-        <a href="https://katerikoti.github.io/puzzle-plane/" target="_blank" rel="noopener noreferrer" id="p10-live" data-fi="Sivusto ↗">Live site ↗</a>
-        <a href="https://github.com/katerikoti/puzzle-plane" target="_blank" rel="noopener noreferrer">GitHub</a>
-      </div>
-    </div>
-    <div class="project-card">
-      <span class="project-num">010</span>
       <div class="project-type" id="p2-type" data-fi="Web-sovellus · Frontend">Web App · Frontend</div>
       <h3>Crochet App</h3>
       <p id="p2-desc" data-fi="Web-sovellus virkkausharrastajille, yhdistää henkilökohtaisen intohimon moderniin frontend-kehitykseen Reactilla ja Vitellä.">A web app for crochet enthusiasts, combining a personal passion with modern front-end development using React and Vite.</p>
@@ -332,7 +295,40 @@
       </div>
     </div>
     <div class="project-card">
-      <span class="project-num">011</span>
+      <div class="project-type" id="p4-type" data-fi="Mobiilisovellus · Peli">Mobile App · Game</div>
+      <h3>Christmas App</h3>
+      <p id="p4-desc" data-fi="Jouluinen mobiilisovellus neljällä minipelillä React Nativella, ensimmäinen askeleeni mobiilisovellusten pariin.">A festive mobile app with four mini-games built in React Native, my first step into mobile development.</p>
+      <div class="project-tags">
+        <span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">React Navigation</span>
+      </div>
+      <div class="project-links">
+        <a href="https://github.com/katerikoti/christmas-app" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+    <div class="project-card">
+      <div class="project-type" id="p7-type" data-fi="Verkkosivu · Kurssiprojekti">Website · Course project</div>
+      <h3>Pielisen Pyörähuolto</h3>
+      <p id="p7-desc" data-fi="Sivusto polkupyöräkorjaamolle. Sisältää tekoälychatbotin sekä ajanvarausjärjestelmän PHP/MySQL-backendillä ja admin-paneelilla.">A website for a bicycle repair shop. Includes an AI chatbot and a booking system with a PHP/MySQL backend and an admin panel.</p>
+      <div class="project-tags">
+        <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">AI chatbot</span>
+      </div>
+      <div class="project-links">
+        <a href="https://github.com/katerikoti/pielisen-pyorahuolto" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+    <div class="project-card">
+      <div class="project-type" id="p5-type" data-fi="Verkkosivu · Kurssiprojekti">Website · Course project</div>
+      <h3>Koivu &amp; Kupari</h3>
+      <p id="p5-desc" data-fi="Sivusto puusepänyritykselle, siisti ja ammattimainen muotoilu brändin identiteetin ja käsityön henkeen.">A website for a carpentry business, with a clean, professional design built to reflect the brand's identity and craft.</p>
+      <div class="project-tags">
+        <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+      </div>
+      <div class="project-links">
+        <a href="https://katerikoti.github.io/koivukupari/" target="_blank" rel="noopener noreferrer" id="p5-live" data-fi="Sivusto ↗">Live site ↗</a>
+        <a href="https://github.com/katerikoti/koivukupari" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+    <div class="project-card">
       <div class="project-type" id="p8-type" data-fi="Verkkosivu · Taide">Website · Art</div>
       <h3>Hilltop Babies</h3>
       <p id="p8-desc" data-fi="Sivusto reborn-nukketaiteelleni, herkkä ja lämmin muotoilu intohimoiselle yleisölle, rakennettu todellisten töiden ympärille.">Website for my reborn doll art, a delicate and warm design for a niche and passionate audience, built around real work.</p>
@@ -344,7 +340,18 @@
         <a href="https://github.com/katerikoti/hilltop-babies" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </div>
-
+    <div class="project-card">
+      <div class="project-type" id="p10-type" data-fi="Verkkosivu · Peli">Website · Game</div>
+      <h3>Puzzle Plane</h3>
+      <p id="p10-desc" data-fi="Pelisivusto lapsilleni, lentokoneessa on klikattavia ikkunoita, joista pääsee minipeleihin. Ensimmäinen koodausprojektini.">A game site I built for my kids, an airplane with clickable windows leading to mini-games. My very first coding project.</p>
+      <div class="project-tags">
+        <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+      </div>
+      <div class="project-links">
+        <a href="https://katerikoti.github.io/puzzle-plane/" target="_blank" rel="noopener noreferrer" id="p10-live" data-fi="Sivusto ↗">Live site ↗</a>
+        <a href="https://github.com/katerikoti/puzzle-plane" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -394,7 +401,17 @@
   Web-kehittäjä <span class="tdot"></span> avoin freelance-työlle <span class="tdot"></span> Avoin yhteistyölle <span class="tdot"></span> Kotipaikka Suomi <span class="tdot"></span> Web-kehittäjä <span class="tdot"></span> avoin freelance-työlle <span class="tdot"></span> Avoin yhteistyölle <span class="tdot"></span> Kotipaikka Suomi <span class="tdot"></span> Web-kehittäjä <span class="tdot"></span> avoin freelance-työlle <span class="tdot"></span> Avoin yhteistyölle <span class="tdot"></span> Kotipaikka Suomi <span class="tdot"></span> Web-kehittäjä <span class="tdot"></span> avoin freelance-työlle <span class="tdot"></span> Avoin yhteistyölle <span class="tdot"></span> Kotipaikka Suomi <span class="tdot"></span>
 </template>
 
-<script src="script.js"></script>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project screenshots" hidden>
+  <button type="button" class="lb-close" aria-label="Close">&times;</button>
+  <button type="button" class="lb-nav lb-prev" aria-label="Previous screenshot">&#8249;</button>
+  <figure class="lb-figure">
+    <img id="lb-img" alt="">
+    <figcaption id="lb-cap"></figcaption>
+  </figure>
+  <button type="button" class="lb-nav lb-next" aria-label="Next screenshot">&#8250;</button>
+</div>
+
+<script src="script.js?v=6"></script>
 </body>
 </html>
 

@@ -81,7 +81,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function showSlide(i) {
     galleryIndex = (i + galleryCount) % galleryCount;
-    lbImg.src = 'images/' + galleryKey + '/' + (galleryIndex + 1) + '.webp?v=5';
+    lbImg.src = 'images/' + galleryKey + '/' + (galleryIndex + 1) + '.webp?v=11';
     lbImg.alt = galleryTitle + ' screenshot ' + (galleryIndex + 1);
     lbCap.textContent = galleryTitle + ' · ' + (galleryIndex + 1) + ' / ' + galleryCount;
   }
@@ -103,7 +103,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (lastTrigger) lastTrigger.focus();
   }
 
-  document.querySelectorAll('.project-shot[data-gallery]').forEach(btn => {
+  document.querySelectorAll('[data-gallery]').forEach(btn => {
     btn.addEventListener('click', () => openGallery(btn));
   });
   lightbox.querySelector('.lb-close').addEventListener('click', closeGallery);

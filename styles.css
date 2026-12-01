@@ -780,3 +780,19 @@ footer {
   .lb-nav { padding: 0.5rem 0.4rem; font-size: 2rem; }
   .project-shot { width: calc(100% + 3rem); margin: -2rem -1.5rem 1.5rem; }
 }
+
+.gallery-link {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: zoom-in;
+  transition: color 0.2s;
+}
+.gallery-link:hover { color: var(--rose); }
+.project-links .gallery-link { color: var(--muted); }

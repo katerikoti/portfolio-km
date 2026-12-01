@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
 
@@ -148,19 +148,19 @@
         <div class="skill-group">
           <h4 id="skills-lang-label" data-fi="Kielet">Languages</h4>
           <ul class="skill-list">
-            <li>HTML</li><li>CSS</li><li>JavaScript</li>
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>TypeScript</li><li>PHP</li>
           </ul>
         </div>
         <div class="skill-group">
           <h4 id="skills-frameworks-label" data-fi="Kehykset">Frameworks</h4>
           <ul class="skill-list">
-            <li>React</li><li>Next.js</li><li>React Native</li><li>Vite</li><li>Prisma</li>
+            <li>React</li><li>Next.js</li><li>React Native</li><li>Vite</li><li>Tailwind</li><li>Express</li><li>Prisma</li><li>React Navigation</li>
           </ul>
         </div>
         <div class="skill-group">
           <h4 id="skills-platforms-label" data-fi="Alustat &amp;amp; työkalut">Platforms &amp; tools</h4>
           <ul class="skill-list">
-            <li>WordPress</li><li>Elementor</li><li>Supabase</li><li>Neon</li><li>Vercel</li><li>GitHub</li><li>VS Code / Cursor</li><li>Emergent</li>
+            <li>WordPress</li><li>Elementor</li><li>Supabase</li><li>Neon</li><li>PostgreSQL</li><li>MySQL</li><li>Node.js</li><li>Expo</li><li>Vercel</li><li>GitHub</li><li>VS Code / Cursor</li><li>Emergent</li>
           </ul>
         </div>
         <div class="skill-group">
@@ -169,6 +169,7 @@
               <li data-fi="Canva / GIMP">Canva / GIMP</li>
               <li data-fi="Peruskuvankäsittely">Basic photo editing</li>
               <li data-fi="Tekoälyavusteinen kehitys">AI-assisted dev</li>
+              <li data-fi="PWA">PWA</li>
             </ul>
         </div>
       </div>
@@ -217,16 +218,15 @@
       </div>
     </div>
     <div class="project-card featured">
-      <button type="button" class="project-shot" data-gallery="speakeasy" data-count="5" data-title="Speakeasy" aria-label="View Speakeasy screenshots"><span class="frame"><span class="frame-inner"><img src="images/speakeasy/1.webp" alt="Speakeasy topic screen" loading="lazy"></span></span><span class="shot-badge" data-fi="5 kuvakaappausta">5 screenshots</span></button>
-      <div class="project-type" id="p12-type" data-fi="Web-sovellus · Full-Stack · PWA">Web App · Full-Stack · PWA</div>
-      <h3>Speakeasy</h3>
-      <p id="p12-desc" data-fi="Puheharjoitus-PWA. Pyöritä pyörää, saat odottamattoman aiheen, valmistaudu, puhu ääneen ajastetun session ajan ja arvioi miltä se tuntui. Suunniteltu tekemään päivittäisestä harjoittelusta helppoa.">A speaking-practice PWA. Spin the wheel, get an unexpected topic, prepare, speak out loud for a timed session, and rate how it felt. Built to make daily speaking practice simple.</p>
+      <button type="button" class="project-shot" data-gallery="offigo" data-count="5" data-title="Offigo" aria-label="View Offigo screenshots"><span class="frame"><span class="frame-inner"><img src="images/offigo/1.webp" alt="Offigo landing page" loading="lazy"></span></span><span class="shot-badge" data-fi="5 kuvakaappausta">5 screenshots</span></button>
+      <div class="project-type" id="p14-type" data-fi="Web-sovellus · Full-Stack · Kehityksessä">Web App · Full-Stack · In development</div>
+      <h3>Offigo</h3>
+      <p id="p14-desc" data-fi="Kokonaisvaltainen työtila yksinyrittäjille. Asiakkaat, projektit, laskut, kulut, kalenteri ja ajanseuranta yhdessä rauhallisessa näkymässä.">A complete workspace for solo entrepreneurs. Clients, projects, invoices, expenses, calendar and time tracking in one calm dashboard.</p>
       <div class="project-tags">
-        <span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Tailwind</span><span class="tag">Prisma</span><span class="tag">PostgreSQL</span><span class="tag">PWA</span>
+        <span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Vite</span><span class="tag">Tailwind</span><span class="tag">Express</span><span class="tag">Prisma</span><span class="tag">PostgreSQL</span>
       </div>
       <div class="project-links">
-        <a href="https://speakeasy-jet-theta.vercel.app/about" target="_blank" rel="noopener noreferrer" id="p12-live" data-fi="Sovellus ↗">Live app ↗</a>
-        <a href="https://github.com/katerikoti/speakeasy" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span id="p14-status" data-fi="Tulossa pian">Coming soon</span>
       </div>
     </div>
     <div class="project-card featured">
@@ -260,6 +260,19 @@
   </div>
   <div class="projects-grid">
     <div class="project-card">
+      <div class="project-type" id="p12-type" data-fi="Web-sovellus · Full-Stack · PWA">Web App · Full-Stack · PWA</div>
+      <h3>Speakeasy</h3>
+      <p id="p12-desc" data-fi="Puheharjoitus-PWA. Pyöritä pyörää, saat odottamattoman aiheen, valmistaudu, puhu ääneen ajastetun session ajan ja arvioi miltä se tuntui. Suunniteltu tekemään päivittäisestä harjoittelusta helppoa.">A speaking-practice PWA. Spin the wheel, get an unexpected topic, prepare, speak out loud for a timed session, and rate how it felt. Built to make daily speaking practice simple.</p>
+      <div class="project-tags">
+        <span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Tailwind</span><span class="tag">Prisma</span><span class="tag">PostgreSQL</span><span class="tag">PWA</span>
+      </div>
+      <div class="project-links">
+        <a href="https://speakeasy-jet-theta.vercel.app/about" target="_blank" rel="noopener noreferrer" id="p12-live" data-fi="Sovellus ↗">Live app ↗</a>
+        <a href="https://github.com/katerikoti/speakeasy" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <button type="button" class="gallery-link" data-gallery="speakeasy" data-count="5" data-title="Speakeasy" data-fi="Kuvakaappaukset ↗">Screenshots ↗</button>
+      </div>
+    </div>
+    <div class="project-card">
       <div class="project-type" id="p1-type" data-fi="Web-sovellus · Full-Stack">Web App · Full-Stack</div>
       <h3>Let It Go</h3>
       <p id="p1-desc" data-fi="Kirjoita mitä et pysty sanomaan ääneen, paina lähetä ja päästä irti. Full-stack-sovellus salatuilla viesteillä, rakennettu Next.js:llä ja Supabasella.">Write what you can't say out loud, hit send, and let it go. A full-stack app with encrypted messages built with Next.js and Supabase.</p>
@@ -269,6 +282,7 @@
       <div class="project-links">
         <a href="https://let-it-go-chi.vercel.app" target="_blank" rel="noopener noreferrer" id="p1-live" data-fi="Sovellus ↗">Live app ↗</a>
         <a href="https://github.com/katerikoti/let-it-go" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <button type="button" class="gallery-link" data-gallery="let-it-go" data-count="3" data-title="Let It Go" data-fi="Kuvakaappaukset ↗">Screenshots ↗</button>
       </div>
     </div>
     <div class="project-card">
@@ -280,18 +294,7 @@
       </div>
       <div class="project-links">
         <a href="https://joensuu.viadia.fi" target="_blank" rel="noopener noreferrer" id="p9-live" data-fi="Sivusto ↗">Live site ↗</a>
-      </div>
-    </div>
-    <div class="project-card">
-      <div class="project-type" id="p2-type" data-fi="Web-sovellus · Frontend">Web App · Frontend</div>
-      <h3>Crochet App</h3>
-      <p id="p2-desc" data-fi="Web-sovellus virkkausharrastajille, yhdistää henkilökohtaisen intohimon moderniin frontend-kehitykseen Reactilla ja Vitellä.">A web app for crochet enthusiasts, combining a personal passion with modern front-end development using React and Vite.</p>
-      <div class="project-tags">
-        <span class="tag">React</span><span class="tag">Vite</span><span class="tag">Vercel</span>
-      </div>
-      <div class="project-links">
-        <a href="https://crochet-app-swart.vercel.app" target="_blank" rel="noopener noreferrer" id="p2-live" data-fi="Sovellus ↗">Live app ↗</a>
-        <a href="https://github.com/katerikoti/crochet-app" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <button type="button" class="gallery-link" data-gallery="viadia" data-count="3" data-title="ViaDia Joensuu" data-fi="Kuvakaappaukset ↗">Screenshots ↗</button>
       </div>
     </div>
     <div class="project-card">
@@ -314,6 +317,7 @@
       </div>
       <div class="project-links">
         <a href="https://github.com/katerikoti/pielisen-pyorahuolto" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <button type="button" class="gallery-link" data-gallery="pielisen-pyorahuolto" data-count="3" data-title="Pielisen Pyörähuolto" data-fi="Kuvakaappaukset ↗">Screenshots ↗</button>
       </div>
     </div>
     <div class="project-card">
@@ -326,6 +330,7 @@
       <div class="project-links">
         <a href="https://katerikoti.github.io/koivukupari/" target="_blank" rel="noopener noreferrer" id="p5-live" data-fi="Sivusto ↗">Live site ↗</a>
         <a href="https://github.com/katerikoti/koivukupari" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <button type="button" class="gallery-link" data-gallery="koivu-kupari" data-count="3" data-title="Koivu & Kupari" data-fi="Kuvakaappaukset ↗">Screenshots ↗</button>
       </div>
     </div>
     <div class="project-card">
@@ -338,6 +343,7 @@
       <div class="project-links">
         <a href="https://katerikoti.github.io/hilltop-babies/" target="_blank" rel="noopener noreferrer" id="p8-live" data-fi="Sivusto ↗">Live site ↗</a>
         <a href="https://github.com/katerikoti/hilltop-babies" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <button type="button" class="gallery-link" data-gallery="hilltop-babies" data-count="3" data-title="Hilltop Babies" data-fi="Kuvakaappaukset ↗">Screenshots ↗</button>
       </div>
     </div>
     <div class="project-card">
@@ -350,6 +356,7 @@
       <div class="project-links">
         <a href="https://katerikoti.github.io/puzzle-plane/" target="_blank" rel="noopener noreferrer" id="p10-live" data-fi="Sivusto ↗">Live site ↗</a>
         <a href="https://github.com/katerikoti/puzzle-plane" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <button type="button" class="gallery-link" data-gallery="puzzle-plane" data-count="3" data-title="Puzzle Plane" data-fi="Kuvakaappaukset ↗">Screenshots ↗</button>
       </div>
     </div>
   </div>
@@ -411,7 +418,7 @@
   <button type="button" class="lb-nav lb-next" aria-label="Next screenshot">&#8250;</button>
 </div>
 
-<script src="script.js?v=6"></script>
+<script src="script.js?v=12"></script>
 </body>
 </html>
 

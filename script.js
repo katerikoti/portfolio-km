@@ -81,7 +81,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function showSlide(i) {
     galleryIndex = (i + galleryCount) % galleryCount;
-    lbImg.src = 'images/' + galleryKey + '/' + (galleryIndex + 1) + '.webp?v=11';
+    lbImg.src = 'images/' + galleryKey + '/' + (galleryIndex + 1) + '.webp?v=12';
     lbImg.alt = galleryTitle + ' screenshot ' + (galleryIndex + 1);
     lbCap.textContent = galleryTitle + ' · ' + (galleryIndex + 1) + ' / ' + galleryCount;
   }
